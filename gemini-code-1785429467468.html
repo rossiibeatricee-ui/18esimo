@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>18 Anni - Francesco & Beatrice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="envelope-container" id="envelopeSection" onclick="openEnvelope()">
+        <img src="busta.jpg" alt="Busta Invito" class="envelope-img">
+        <p class="click-hint">Clicca sulla busta per aprire</p>
+    </div>
+
+    <div class="invitation-container" id="invitationSection">
+        <img src="biglietto.jpg" alt="Invito 18 Anni" class="main-card-img">
+
+        <a href="https://www.bing.com/maps/search?mepi=0%7E%7EEmbedded%7EAddress_Link&ty=18&v=2&sV=1&FORM=MPSRPL&q=Symp%C3%B2&ss=id.ypid%3AYN5FDC63DD8754215&ppois=44.500240325927734_11.334672927856445_Symp%C3%B2_YN5FDC63DD8754215%7E&cp=44.500240%7E11.334673&lvl=11&style=r" 
+           target="_blank" class="hotspot map-link" title="Dove si terrà la festa"></a>
+
+        <div class="hotspot dress-btn" onclick="openDressCode()" title="Mostra Dress Code"></div>
+
+        <a href="https://wa.me/39XXXXXXXXXX?text=Ciao%20Beatrice,%20confermo%20la%20mia%20presenza!" 
+           target="_blank" class="hotspot wa-beatrice" title="Conferma Beatrice"></a>
+
+        <a href="https://wa.me/39XXXXXXXXXX?text=Ciao%20Francesco,%20confermo%20la%20mia%20presenza!" 
+           target="_blank" class="hotspot wa-francesco" title="Conferma Francesco"></a>
+    </div>
+
+    <div class="modal" id="dressModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDressCode()">&times;</span>
+            <img src="dresscode.jpg" alt="Dress Code" class="modal-img">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
